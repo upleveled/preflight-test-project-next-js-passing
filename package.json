@@ -20,10 +20,10 @@
     "sass": "1.109.0",
     "server-only": "0.0.1",
     "sharp": "0.35.6",
-    "tsx": "4.23.15"
+    "tsx": "4.23.16"
   },
   "devDependencies": {
-    "@ts-safeql/eslint-plugin": "5.4.5",
+    "@ts-safeql/eslint-plugin": "5.4.6",
     "@types/dotenv-safe": "9.1.0",
     "@types/node": "26.6.12",
     "@types/react": "19.3.3",
