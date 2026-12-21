@@ -26,7 +26,7 @@
     "@ts-safeql/eslint-plugin": "5.4.6",
     "@types/dotenv-safe": "9.1.0",
     "@types/node": "26.6.12",
-    "@types/react": "19.3.3",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
     "eslint": "10.17.0",
     "eslint-config-upleveled": "11.0.3",
