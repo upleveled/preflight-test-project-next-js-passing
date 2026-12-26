@@ -14,16 +14,16 @@
     "@upleveled/ley": "1.0.0",
     "dotenv-safe": "9.1.0",
     "next": "16.5.3",
-    "postgres": "3.4.9",
+    "postgres": "4.3.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "sass": "1.109.0",
+    "sass": "2.2.0",
     "server-only": "0.0.1",
     "sharp": "0.35.6",
     "tsx": "4.23.16"
   },
   "devDependencies": {
-    "@ts-safeql/eslint-plugin": "5.4.6",
+    "@ts-safeql/eslint-plugin": "6.0.0",
     "@types/dotenv-safe": "9.1.0",
     "@types/node": "26.6.12",
     "@types/react": "19.3.4",
@@ -34,9 +34,9 @@
     "prettier": "3.10.3",
     "prettier-plugin-embed": "0.8.2",
     "prettier-plugin-sql": "0.20.0",
-    "stylelint": "17.16.0",
+    "stylelint": "18.2.0",
     "stylelint-config-upleveled": "2.0.5",
-    "typescript": "6.0.3"
+    "typescript": "7.1.2"
   },
   "devEngines": {
     "packageManager": {
